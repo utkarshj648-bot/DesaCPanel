@@ -1,0 +1,705 @@
+// ============================================
+// Component-Specific Styling Examples
+// OsherVest Design System
+// ============================================
+
+// ============================================
+// 1. LOGIN CARD EXAMPLE
+// ============================================
+
+.login-card-example {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-4xl);
+  padding: var(--space-10);
+  box-shadow: var(--shadow-floating);
+  max-width: 450px;
+  animation: slideUp var(--transition-smooth);
+}
+
+// ============================================
+// 2. SIDEBAR EXAMPLE
+// ============================================
+
+.sidebar-example {
+  background: var(--bg-primary);
+  border-right: 1px solid var(--border-light);
+  box-shadow: var(--shadow-card);
+  width: 280px;
+  height: 100vh;
+  
+  .sidebar-item {
+    @extend .sidebar-item; // From theme.scss
+  }
+}
+
+// ============================================
+// 3. NAVBAR EXAMPLE
+// ============================================
+
+.navbar-example {
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-4) var(--space-6);
+  
+  .nav-link {
+    @extend .nav-link; // From theme.scss
+  }
+}
+
+// ============================================
+// 4. DATA GRID EXAMPLE
+// ============================================
+
+.data-grid-example {
+  @extend .data-grid; // From theme.scss
+  
+  .grid-header {
+    @extend .grid-header;
+  }
+  
+  .grid-row {
+    @extend .grid-row;
+  }
+  
+  .grid-cell {
+    @extend .grid-cell;
+  }
+}
+
+// ============================================
+// 5. FILTERS EXAMPLE
+// ============================================
+
+.filter-container {
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-card);
+  margin-bottom: var(--space-6);
+  
+  .filter-group {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+  
+  .filter-select {
+    padding: var(--space-2) var(--space-4);
+    border: 2px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    font-size: var(--text-sm);
+    transition: all var(--transition-base);
+    
+    &:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px var(--shadow-glow);
+    }
+  }
+}
+
+// ============================================
+// 6. TAG BADGE EXAMPLE
+// ============================================
+
+.tag-badge-example {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  
+  &:hover {
+    background: var(--accent-primary);
+    color: var(--text-light);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-soft);
+  }
+  
+  &.tag-removable {
+    padding-right: var(--space-2);
+    
+    .tag-remove {
+      cursor: pointer;
+      margin-left: var(--space-1);
+      opacity: 0.7;
+      
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+// ============================================
+// 7. MODAL EXAMPLE
+// ============================================
+
+.modal-example {
+  .modal-backdrop {
+    @extend .modal-backdrop;
+  }
+  
+  .modal-content {
+    @extend .modal-content;
+    padding: var(--space-8);
+    
+    .modal-header {
+      margin-bottom: var(--space-6);
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid var(--border-light);
+      
+      h2 {
+        font-family: var(--font-heading);
+        font-size: var(--text-2xl);
+        font-weight: var(--font-bold);
+        color: var(--text-primary);
+        margin: 0;
+      }
+    }
+    
+    .modal-body {
+      margin-bottom: var(--space-6);
+    }
+    
+    .modal-footer {
+      display: flex;
+      justify-content: flex-end;
+      gap: var(--space-3);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border-light);
+    }
+  }
+}
+
+// ============================================
+// 8. AUTOMATION BUILDER NODE EXAMPLE
+// ============================================
+
+.automation-node {
+  background: var(--bg-primary);
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-card);
+  min-width: 200px;
+  transition: all var(--transition-base);
+  cursor: move;
+  
+  &:hover {
+    border-color: var(--accent-primary);
+    box-shadow: var(--shadow-elevated);
+    transform: translateY(-2px);
+  }
+  
+  .node-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--border-light);
+    
+    .node-icon {
+      font-size: var(--text-xl);
+    }
+    
+    .node-title {
+      font-weight: var(--font-semibold);
+      color: var(--text-primary);
+      font-size: var(--text-sm);
+    }
+  }
+  
+  .node-body {
+    font-size: var(--text-xs);
+    color: var(--text-secondary);
+  }
+}
+
+// ============================================
+// 9. CONTACT PROFILE CARD EXAMPLE
+// ============================================
+
+.contact-profile-card {
+  @extend .soft-card;
+  text-align: center;
+  
+  .contact-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-full);
+    margin: 0 auto var(--space-4);
+    border: 3px solid var(--accent-primary);
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .contact-name {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-2);
+  }
+  
+  .contact-phone {
+    color: var(--text-secondary);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-4);
+  }
+  
+  .contact-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    justify-content: center;
+    margin-top: var(--space-4);
+  }
+}
+
+// ============================================
+// 10. CHAT BUBBLE EXAMPLE
+// ============================================
+
+.chat-bubble {
+  max-width: 70%;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-2xl);
+  margin-bottom: var(--space-2);
+  animation: slideIn var(--transition-base);
+  
+  &.bubble-sent {
+    background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+    color: var(--text-light);
+    margin-left: auto;
+    border-bottom-right-radius: var(--radius-sm);
+  }
+  
+  &.bubble-received {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-light);
+    margin-right: auto;
+    border-bottom-left-radius: var(--radius-sm);
+  }
+  
+  .bubble-time {
+    font-size: var(--text-xs);
+    opacity: 0.7;
+    margin-top: var(--space-1);
+    text-align: right;
+  }
+}
+
+// ============================================
+// 11. CHAT WINDOW EXAMPLE
+// ============================================
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg-secondary);
+  
+  .chat-header {
+    background: var(--bg-primary);
+    padding: var(--space-4) var(--space-6);
+    border-bottom: 1px solid var(--border-light);
+    box-shadow: var(--shadow-soft);
+    
+    .chat-contact-info {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+  }
+  
+  .chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+  
+  .chat-input {
+    background: var(--bg-primary);
+    padding: var(--space-4);
+    border-top: 1px solid var(--border-light);
+    box-shadow: 0 -2px 8px var(--shadow-sm);
+    
+    .input-group {
+      display: flex;
+      gap: var(--space-2);
+      
+      textarea {
+        flex: 1;
+        @extend .input-field;
+        resize: none;
+        min-height: 60px;
+      }
+      
+      button {
+        @extend .primary-btn;
+        align-self: flex-end;
+      }
+    }
+  }
+}
+
+// ============================================
+// 12. TEMPLATE LIST CARD EXAMPLE
+// ============================================
+
+.template-card {
+  @extend .soft-card;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-floating);
+  }
+  
+  .template-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: var(--space-3);
+    
+    .template-name {
+      font-family: var(--font-heading);
+      font-size: var(--text-lg);
+      font-weight: var(--font-semibold);
+      color: var(--text-primary);
+    }
+    
+    .template-status {
+      @extend .badge;
+      @extend .badge-primary;
+    }
+  }
+  
+  .template-body {
+    color: var(--text-secondary);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-3);
+    line-height: var(--leading-relaxed);
+  }
+  
+  .template-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border-light);
+    
+    .template-meta {
+      font-size: var(--text-xs);
+      color: var(--text-muted);
+    }
+  }
+}
+
+// ============================================
+// 13. PRIMARY BUTTON EXAMPLE
+// ============================================
+
+.primary-button-example {
+  @extend .primary-btn;
+  
+  // Additional customizations if needed
+  &.btn-large {
+    padding: var(--space-4) var(--space-8);
+    font-size: var(--text-lg);
+  }
+  
+  &.btn-small {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+  }
+}
+
+// ============================================
+// 14. INPUT + LABEL EXAMPLE
+// ============================================
+
+.form-input-example {
+  .form-label {
+    display: block;
+    font-weight: var(--font-medium);
+    color: var(--text-primary);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-2);
+  }
+  
+  .form-input {
+    @extend .input-field;
+  }
+  
+  .form-help {
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    margin-top: var(--space-1);
+  }
+  
+  .form-error {
+    font-size: var(--text-xs);
+    color: var(--error);
+    margin-top: var(--space-1);
+  }
+}
+
+// ============================================
+// 15. TOAST NOTIFICATION EXAMPLE
+// ============================================
+
+.toast-notification {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4) var(--space-6);
+  box-shadow: var(--shadow-floating);
+  min-width: 300px;
+  max-width: 500px;
+  animation: slideUp var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--accent-primary);
+  }
+  
+  &.toast-success::before {
+    background: var(--success);
+  }
+  
+  &.toast-error::before {
+    background: var(--error);
+  }
+  
+  &.toast-warning::before {
+    background: var(--warning);
+  }
+  
+  &.toast-info::before {
+    background: var(--info);
+  }
+  
+  .toast-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-2);
+    
+    .toast-title {
+      font-weight: var(--font-semibold);
+      color: var(--text-primary);
+      font-size: var(--text-sm);
+    }
+    
+    .toast-close {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-muted);
+      font-size: var(--text-lg);
+      padding: 0;
+      transition: color var(--transition-fast);
+      
+      &:hover {
+        color: var(--text-primary);
+      }
+    }
+  }
+  
+  .toast-body {
+    color: var(--text-secondary);
+    font-size: var(--text-sm);
+    line-height: var(--leading-relaxed);
+  }
+}
+
+// ============================================
+// 16. STAT CARD EXAMPLE
+// ============================================
+
+.stat-card {
+  @extend .soft-card;
+  text-align: center;
+  
+  .stat-icon {
+    font-size: var(--text-4xl);
+    margin-bottom: var(--space-3);
+  }
+  
+  .stat-value {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: var(--font-extrabold);
+    color: var(--accent-primary);
+    margin-bottom: var(--space-2);
+  }
+  
+  .stat-label {
+    color: var(--text-secondary);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .stat-change {
+    margin-top: var(--space-2);
+    font-size: var(--text-xs);
+    font-weight: var(--font-semibold);
+    
+    &.positive {
+      color: var(--success);
+    }
+    
+    &.negative {
+      color: var(--error);
+    }
+  }
+}
+
+// ============================================
+// 17. DROPDOWN MENU EXAMPLE
+// ============================================
+
+.dropdown-menu {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-2);
+  min-width: 200px;
+  animation: slideUp var(--transition-base);
+  
+  .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-lg);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: all var(--transition-fast);
+    font-size: var(--text-sm);
+    
+    &:hover {
+      background: var(--bg-tertiary);
+      color: var(--accent-primary);
+    }
+    
+    &.active {
+      background: linear-gradient(90deg, var(--bg-tertiary) 0%, transparent 100%);
+      color: var(--accent-primary);
+      font-weight: var(--font-semibold);
+    }
+  }
+  
+  .dropdown-divider {
+    height: 1px;
+    background: var(--border-light);
+    margin: var(--space-2) 0;
+  }
+}
+
+// ============================================
+// 18. SEARCH BAR EXAMPLE
+// ============================================
+
+.search-bar {
+  position: relative;
+  
+  .search-input {
+    @extend .input-field;
+    padding-left: var(--space-12);
+  }
+  
+  .search-icon {
+    position: absolute;
+    left: var(--space-4);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+  }
+  
+  .search-clear {
+    position: absolute;
+    right: var(--space-4);
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-muted);
+    transition: color var(--transition-fast);
+    
+    &:hover {
+      color: var(--accent-primary);
+    }
+  }
+}
+
+// ============================================
+// 19. PROGRESS BAR EXAMPLE
+// ============================================
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+    border-radius: var(--radius-full);
+    transition: width var(--transition-smooth);
+    box-shadow: 0 0 10px var(--shadow-glow);
+  }
+}
+
+// ============================================
+// 20. LOADING SPINNER EXAMPLE
+// ============================================
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--bg-tertiary);
+  border-top-color: var(--accent-primary);
+  border-radius: var(--radius-full);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+

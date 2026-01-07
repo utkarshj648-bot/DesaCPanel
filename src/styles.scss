@@ -1,0 +1,225 @@
+/* ============================================
+   OsherVest Design System
+   Import Theme Configuration
+   ============================================ */
+
+@import './theme/theme.scss';
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Color Palette from Screenshot - Brown/Orange Theme */
+  --primary-50: #fff5e6;
+  --primary-100: #ffe0b3;
+  --primary-200: #ffcc80;
+  --primary-300: #ffb84d;
+  --primary-400: #ffa31a;
+  --primary-500: #ff8c00;
+  --primary-600: #e67e00;
+  --primary-700: #cc7000;
+  --primary-800: #b36200;
+  --primary-900: #995400;
+
+  --brown-50: #faf8f5;
+  --brown-100: #f5f0e8;
+  --brown-200: #e8ddd0;
+  --brown-300: #d4c4b0;
+  --brown-400: #b8a085;
+  --brown-500: #8b6f47;
+  --brown-600: #6b5435;
+  --brown-700: #4a3a24;
+  --brown-800: #2d2316;
+  --brown-900: #1a150d;
+
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+
+  --success: #10b981;
+  --error: #ef4444;
+  --warning: #f59e0b;
+  --info: #3b82f6;
+
+  --bg-primary: #8b6f47;
+  --bg-secondary: #faf8f5;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+
+  /* Dark Mode Variables */
+  --dark-bg-primary: #1a150d;
+  --dark-bg-secondary: #2d2316;
+  --dark-text-primary: #f9fafb;
+  --dark-text-secondary: #d1d5db;
+  --dark-border-color: #4a3a24;
+}
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.dark-mode {
+  background-color: var(--dark-bg-primary);
+  color: var(--dark-text-primary);
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &.btn-primary {
+    background: linear-gradient(135deg, var(--primary-500), var(--primary-600));
+    color: white;
+
+    &:hover {
+      background: linear-gradient(135deg, var(--primary-600), var(--primary-700));
+    }
+  }
+
+  &.btn-secondary {
+    background: var(--gray-200);
+    color: var(--gray-700);
+
+    &:hover {
+      background: var(--gray-300);
+    }
+  }
+
+  &.btn-outline {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+
+    &:hover {
+      background: var(--gray-50);
+    }
+  }
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.dark-mode .card {
+  background: var(--dark-bg-secondary);
+  color: var(--dark-text-primary);
+}
+
+/* Scrollbar Styling - OsherVest Theme */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, var(--color-brown-medium) 0%, var(--color-warm-orange) 100%);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-tertiary);
+  transition: all var(--transition-base);
+
+  &:hover {
+    background: linear-gradient(135deg, var(--color-orange-bright) 0%, var(--color-peach-soft) 100%);
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Loading Spinner */
+.spinner {
+  border: 3px solid var(--gray-200);
+  border-top: 3px solid var(--primary-500);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+

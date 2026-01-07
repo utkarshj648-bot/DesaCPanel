@@ -1,0 +1,816 @@
+// ============================================
+// OsherVest Design System
+// Complete Theme Configuration
+// ============================================
+
+// ============================================
+// 1. COLOR PALETTE
+// ============================================
+
+:root {
+  // Primary Colors (Matching Screenshot)
+  --color-brown-dark: #3A1F0F;        // Dark brown (sidebar, cards)
+  --color-brown-medium: #845236;      // Medium brown
+  --color-brown-light: #C4A484;       // Light brown (inactive buttons)
+  --color-orange-vibrant: #FF6B35;    // Vibrant orange (header, active buttons)
+  --color-orange-active: #FF7A45;     // Active button orange
+  --color-cream-light: #F5E6D3;       // Light cream (main background)
+  --color-cream-card: #E8D5C4;        // Cream for card buttons
+  
+  // Background Colors
+  --bg-primary: #FFFFFF;               // White
+  --bg-secondary: #F5E6D3;            // Light cream (main content)
+  --bg-tertiary: #E8D5C4;             // Cream for cards
+  --bg-sidebar: #3A1F0F;              // Dark brown sidebar
+  --bg-header: #FF6B35;                // Vibrant orange header
+  --bg-card-dark: #3A1F0F;            // Dark brown cards
+  --bg-button-active: #FF6B35;        // Orange active buttons
+  --bg-button-inactive: #C4A484;      // Light brown inactive buttons
+  
+  // Text Colors
+  --text-primary: #3A1F0F;            // Dark brown text
+  --text-secondary: #845236;          // Medium brown text
+  --text-muted: #A67C52;              // Muted brown
+  --text-light: #FFFFFF;              // White text (on dark/orange)
+  --text-on-dark: #FFFFFF;            // White text on dark brown
+  --text-on-orange: #FFFFFF;          // White text on orange
+  --text-on-cream: #3A1F0F;           // Dark brown on cream
+  
+  // Accent Colors
+  --accent-primary: #FF6B35;          // Vibrant orange
+  --accent-secondary: #FF7A45;        // Active orange
+  --accent-hover: #FF8A55;            // Hover orange
+  --accent-active: #FF6B35;           // Active state
+  
+  // Status Colors
+  --success: #10B981;
+  --success-light: #D1FAE5;
+  --warning: #F59E0B;
+  --warning-light: #FEF3C7;
+  --error: #EF4444;
+  --error-light: #FEE2E2;
+  --info: #3B82F6;
+  --info-light: #DBEAFE;
+  
+  // Border Colors
+  --border-light: rgba(58, 31, 15, 0.1);
+  --border-medium: rgba(58, 31, 15, 0.2);
+  --border-dark: rgba(58, 31, 15, 0.3);
+  --border-accent: rgba(255, 122, 69, 0.3);
+  
+  // Shadow Colors
+  --shadow-sm: rgba(0, 0, 0, 0.08);
+  --shadow-md: rgba(0, 0, 0, 0.12);
+  --shadow-lg: rgba(0, 0, 0, 0.16);
+  --shadow-xl: rgba(0, 0, 0, 0.24);
+  --shadow-glass: rgba(255, 255, 255, 0.25);
+  --shadow-glow: rgba(255, 122, 69, 0.3);
+  
+  // Glassmorphism
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  
+  // ============================================
+  // 2. TYPOGRAPHY
+  // ============================================
+  
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Poppins', 'Inter', sans-serif;
+  --font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  // Font Sizes
+  --text-xs: 0.75rem;      // 12px
+  --text-sm: 0.875rem;     // 14px
+  --text-base: 1rem;       // 16px
+  --text-lg: 1.125rem;     // 18px
+  --text-xl: 1.25rem;      // 20px
+  --text-2xl: 1.5rem;      // 24px
+  --text-3xl: 1.875rem;    // 30px
+  --text-4xl: 2.25rem;     // 36px
+  --text-5xl: 3rem;        // 48px
+  
+  // Font Weights
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+  
+  // Line Heights
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+  
+  // ============================================
+  // 3. SPACING SYSTEM
+  // ============================================
+  
+  --space-1: 0.25rem;   // 4px
+  --space-2: 0.5rem;    // 8px
+  --space-3: 0.75rem;   // 12px
+  --space-4: 1rem;      // 16px
+  --space-5: 1.25rem;   // 20px
+  --space-6: 1.5rem;    // 24px
+  --space-8: 2rem;      // 32px
+  --space-10: 2.5rem;   // 40px
+  --space-12: 3rem;     // 48px
+  --space-16: 4rem;     // 64px
+  --space-20: 5rem;     // 80px
+  --space-24: 6rem;     // 96px
+  
+  // ============================================
+  // 4. BORDER RADIUS
+  // ============================================
+  
+  --radius-sm: 0.375rem;   // 6px
+  --radius-md: 0.5rem;     // 8px
+  --radius-lg: 0.75rem;    // 12px
+  --radius-xl: 1rem;       // 16px
+  --radius-2xl: 1.125rem;  // 18px
+  --radius-3xl: 1.5rem;    // 24px
+  --radius-4xl: 1.75rem;   // 28px
+  --radius-full: 9999px;
+  
+  // ============================================
+  // 5. SHADOWS
+  // ============================================
+  
+  --shadow-soft: 0 2px 8px var(--shadow-sm);
+  --shadow-card: 0 4px 12px var(--shadow-md);
+  --shadow-elevated: 0 8px 20px var(--shadow-md);
+  --shadow-floating: 0 12px 32px var(--shadow-lg);
+  --shadow-glow: 0 0 20px var(--shadow-glow);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.1);
+  
+  // ============================================
+  // 6. TRANSITIONS
+  // ============================================
+  
+  --transition-fast: 150ms ease-out;
+  --transition-base: 200ms ease-out;
+  --transition-slow: 250ms ease-out;
+  --transition-smooth: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  // ============================================
+  // 7. Z-INDEX SCALE
+  // ============================================
+  
+  --z-base: 1;
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+  
+  // ============================================
+  // 8. BREAKPOINTS (for reference)
+  // ============================================
+  
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+// ============================================
+// 9. GRADIENT BACKGROUNDS
+// ============================================
+
+.gradient-bg-primary {
+  background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-mid) 50%, var(--bg-gradient-end) 100%);
+}
+
+.gradient-bg-warm {
+  background: linear-gradient(135deg, var(--color-brown-medium) 0%, var(--color-warm-orange) 100%);
+}
+
+.gradient-bg-orange {
+  background: linear-gradient(135deg, var(--color-orange-bright) 0%, var(--color-peach-soft) 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-orange-bright) 0%, var(--color-peach-soft) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// ============================================
+// 10. GLASSMORPHISM
+// ============================================
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-glass);
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+// ============================================
+// 11. CARD STYLES
+// ============================================
+
+.soft-card {
+  background: var(--bg-primary);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-elevated);
+  padding: var(--space-6);
+  transition: all var(--transition-base);
+  
+  &:hover {
+    box-shadow: var(--shadow-floating);
+    transform: translateY(-2px);
+  }
+}
+
+.elevated-card {
+  background: var(--bg-primary);
+  border-radius: var(--radius-3xl);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-8);
+}
+
+.rounded-card {
+  border-radius: var(--radius-4xl);
+  background: var(--bg-primary);
+  box-shadow: var(--shadow-card);
+}
+
+// ============================================
+// 12. BUTTON STYLES
+// ============================================
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  border: none;
+  border-radius: var(--radius-xl);
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+  
+  &:active {
+    transform: scale(0.98);
+  }
+  
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  color: var(--text-light);
+  box-shadow: 0 4px 12px var(--shadow-glow);
+  
+  &:hover:not(:disabled) {
+    box-shadow: 0 6px 20px var(--shadow-glow);
+    transform: translateY(-2px);
+  }
+  
+  &:active {
+    transform: translateY(0) scale(0.98);
+  }
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--accent-primary);
+  color: var(--accent-primary);
+  
+  &:hover:not(:disabled) {
+    background: var(--accent-primary);
+    color: var(--text-light);
+    box-shadow: 0 4px 12px var(--shadow-glow);
+  }
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-primary);
+  
+  &:hover:not(:disabled) {
+    background: var(--bg-tertiary);
+  }
+}
+
+.btn-icon {
+  padding: var(--space-2);
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: var(--text-secondary);
+  
+  &:hover {
+    background: var(--bg-tertiary);
+    color: var(--accent-primary);
+  }
+}
+
+// ============================================
+// 13. INPUT FIELDS
+// ============================================
+
+.input-field {
+  width: 100%;
+  padding: var(--space-4) var(--space-5);
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  transition: all var(--transition-base);
+  
+  &:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px var(--shadow-glow);
+  }
+  
+  &::placeholder {
+    color: var(--text-muted);
+  }
+  
+  &:disabled {
+    background: var(--bg-tertiary);
+    cursor: not-allowed;
+  }
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  
+  .input-icon {
+    position: absolute;
+    left: var(--space-4);
+    color: var(--text-muted);
+    pointer-events: none;
+  }
+  
+  .input-field {
+    padding-left: var(--space-12);
+  }
+  
+  .input-action {
+    position: absolute;
+    right: var(--space-4);
+    cursor: pointer;
+    color: var(--text-muted);
+    
+    &:hover {
+      color: var(--accent-primary);
+    }
+  }
+}
+
+// ============================================
+// 14. TABS
+// ============================================
+
+.tab-container {
+  display: flex;
+  gap: var(--space-4);
+  border-bottom: 2px solid var(--border-light);
+  margin-bottom: var(--space-6);
+}
+
+.tab-item {
+  padding: var(--space-3) var(--space-6);
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  position: relative;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--accent-primary);
+    transform: scaleX(0);
+    transition: transform var(--transition-base);
+  }
+  
+  &.active {
+    color: var(--accent-primary);
+    font-weight: var(--font-semibold);
+    
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+  
+  &:hover:not(.active) {
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+  }
+}
+
+// ============================================
+// 15. DATA TABLES & GRIDS
+// ============================================
+
+.data-grid {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--bg-primary);
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.grid-header {
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  font-weight: var(--font-semibold);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: var(--space-4) var(--space-6);
+  text-align: left;
+  border-bottom: 2px solid var(--border-medium);
+}
+
+.grid-row {
+  transition: all var(--transition-fast);
+  border-bottom: 1px solid var(--border-light);
+  
+  &:hover {
+    background: var(--bg-tertiary);
+    box-shadow: 0 2px 8px var(--shadow-sm);
+  }
+  
+  &:last-child {
+    border-bottom: none;
+  }
+  
+  &.even {
+    background: var(--bg-secondary);
+  }
+  
+  &.odd {
+    background: var(--bg-primary);
+  }
+}
+
+.grid-cell {
+  padding: var(--space-4) var(--space-6);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  vertical-align: middle;
+}
+
+.grid-smooth {
+  .grid-row {
+    transition: all var(--transition-base);
+  }
+  
+  .grid-header {
+    background: linear-gradient(135deg, rgba(230, 217, 206, 0.5) 0%, rgba(248, 244, 240, 0.5) 100%);
+  }
+}
+
+// ============================================
+// 16. BADGES & TAGS
+// ============================================
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  line-height: 1;
+}
+
+.badge-primary {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  color: var(--text-light);
+}
+
+.badge-success {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.badge-warning {
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+.badge-error {
+  background: var(--error-light);
+  color: var(--error);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  
+  &.tag-removable {
+    padding-right: var(--space-2);
+  }
+}
+
+// ============================================
+// 17. MODALS
+// ============================================
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(58, 31, 15, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: var(--z-modal-backdrop);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn var(--transition-base);
+}
+
+.modal-content {
+  background: var(--bg-primary);
+  border-radius: var(--radius-3xl);
+  box-shadow: var(--shadow-floating);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: auto;
+  animation: slideUp var(--transition-smooth);
+  position: relative;
+  z-index: var(--z-modal);
+}
+
+// ============================================
+// 18. SIDEBAR
+// ============================================
+
+.sidebar {
+  background: var(--bg-primary);
+  border-right: 1px solid var(--border-light);
+  box-shadow: var(--shadow-card);
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-6);
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  border-left: 3px solid transparent;
+  
+  &:hover {
+    background: var(--bg-tertiary);
+    color: var(--accent-primary);
+  }
+  
+  &.active {
+    background: linear-gradient(90deg, var(--bg-tertiary) 0%, transparent 100%);
+    color: var(--accent-primary);
+    border-left-color: var(--accent-primary);
+    font-weight: var(--font-semibold);
+  }
+}
+
+// ============================================
+// 19. NAVBAR
+// ============================================
+
+.navbar {
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-4) var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  
+  &:hover {
+    color: var(--accent-primary);
+    background: var(--bg-tertiary);
+  }
+  
+  &.active {
+    color: var(--accent-primary);
+    font-weight: var(--font-semibold);
+  }
+}
+
+// ============================================
+// 20. ANIMATIONS
+// ============================================
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--transition-base);
+}
+
+.animate-slide-up {
+  animation: slideUp var(--transition-smooth);
+}
+
+.animate-slide-in {
+  animation: slideIn var(--transition-base);
+}
+
+.animate-scale-in {
+  animation: scaleIn var(--transition-base);
+}
+
+// ============================================
+// 21. UTILITY CLASSES
+// ============================================
+
+// Text Utilities
+.accent-text {
+  color: var(--accent-primary);
+}
+
+.text-gradient {
+  @extend .gradient-text;
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+// Spacing Utilities
+.round-xl {
+  border-radius: var(--radius-xl);
+}
+
+.round-2xl {
+  border-radius: var(--radius-2xl);
+}
+
+.round-3xl {
+  border-radius: var(--radius-3xl);
+}
+
+.round-4xl {
+  border-radius: var(--radius-4xl);
+}
+
+// Elevation
+.elevated {
+  box-shadow: var(--shadow-elevated);
+}
+
+.elevated-hover {
+  transition: all var(--transition-base);
+  
+  &:hover {
+    box-shadow: var(--shadow-floating);
+    transform: translateY(-2px);
+  }
+}
+
+// Background Utilities
+.bg-glass {
+  @extend .glass-card;
+}
+
+.bg-soft {
+  background: var(--bg-secondary);
+}
+
+.bg-warm {
+  background: linear-gradient(135deg, var(--color-brown-medium) 0%, var(--color-warm-orange) 100%);
+}
+
+// ============================================
+// 22. DARK MODE PLACEHOLDER
+// ============================================
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    // Dark mode overrides can be added here
+    // Currently maintaining light theme as per design
+  }
+}
+
+// ============================================
+// 23. RESPONSIVE UTILITIES
+// ============================================
+
+@media (max-width: 768px) {
+  .soft-card,
+  .elevated-card {
+    padding: var(--space-4);
+    border-radius: var(--radius-xl);
+  }
+  
+  .btn {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+  }
+}
+
